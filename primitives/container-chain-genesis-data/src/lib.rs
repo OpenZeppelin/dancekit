@@ -22,7 +22,7 @@ use frame_support::{CloneNoBound, DebugNoBound, DefaultNoBound, EqNoBound, Parti
 
 use {
     frame_support::BoundedVec,
-    parity_scale_codec::{Decode, Encode},
+    parity_scale_codec::{DecodeWithMemTracking, Decode, Encode},
     sp_std::vec::Vec,
 };
 
@@ -62,6 +62,7 @@ pub mod json;
     PartialEqNoBound,
     Encode,
     Decode,
+    DecodeWithMemTracking,
     scale_info::TypeInfo,
     serde::Deserialize,
     serde::Serialize,
@@ -88,6 +89,7 @@ pub struct ContainerChainGenesisData {
     PartialEqNoBound,
     Encode,
     Decode,
+    DecodeWithMemTracking,
     scale_info::TypeInfo,
     serde::Deserialize,
     serde::Serialize,
@@ -105,6 +107,7 @@ pub struct Properties {
     PartialEqNoBound,
     Encode,
     Decode,
+    DecodeWithMemTracking,
     scale_info::TypeInfo,
     serde::Deserialize,
     serde::Serialize,
@@ -136,6 +139,7 @@ impl Default for TokenMetadata {
     PartialOrd,
     Encode,
     Decode,
+    DecodeWithMemTracking,
     scale_info::TypeInfo,
     serde::Deserialize,
     serde::Serialize,
