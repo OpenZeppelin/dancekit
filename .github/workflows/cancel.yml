@@ -1,5 +1,8 @@
 name: Cancel
 on: [push]
+permissions:
+  contents: read
+
 jobs:
   cancel:
     name: "Cancel Previous Build"

@@ -20,6 +20,9 @@ on:
 env:
   NODE_OPTIONS: "--max-old-space-size=12288"
 
+permissions:
+  contents: read
+
 jobs:
   ####### Check files and formatting #######
   set-tags:
